@@ -182,6 +182,11 @@ git clone https://github.com/aremit/The-Great-Flow-of-Yi-Dao.git
 
 - "Cosmic Life" within ITP‑CLDS is not a metaphor that likens the universe to a living creature. The Cosmic Life Dynamic System provides a set of generative principles, and living beings are only one manifestation under these principles.Use in this framework is not figurative comparison, but the method of analogical categorization (quwu bilei)— drawing inferences by patterned analogy.
 
+- 气如乐：乐非玄学，闻之则心随；气非玄学，感之则势显。不能以不可直接量化，便否定其真实作用；亦不能以感应当下，便误认为已证物理定律。气者，取物比类之枢，非虚言也。
+
+- Qi is like music. Music is not mysticism; when we hear it, our hearts respond. Qi is not mysticism either; when we sense it, its tendency becomes manifest. We should not dismiss its real effect merely because it cannot be directly quantified, nor should we treat a personal sensing experience as a proven physical law. Qi serves as the pivotal point for reasoning by patterned analogy, and it is not empty speculation.
+
+
 ## 核心概念与框架 / Core Concepts and Framework
 ### 气-形差分 / Qi-Form Differentiation
 -   **中文**：宇宙的基本过程是“**气**”（无形能量、潜能、信息）与“**形**”（有形结构、显化现象）之间永不停息的相互转化与循环。
