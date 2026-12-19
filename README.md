@@ -178,6 +178,10 @@ git clone https://github.com/aremit/The-Great-Flow-of-Yi-Dao.git
 -   **中文**：宇宙生命动态系统与激活论是一个跨学科的**元理论框架**及其核心理论。它旨在融合东方传统生成哲学与西方现代系统科学，提出宇宙是一个内在蕴含生命性的、自组织的**动态流形**。其核心理论“激活论”重新诠释“对称性破缺”等概念，认为万物的显现是宇宙潜能从潜在态“激活”为现象的必要事件。
 -   **English**: The Cosmic Life Dynamic System and Activationism is a transdisciplinary **meta-theoretical framework** and its core theory. It seeks to integrate traditional Eastern generative philosophy with modern Western systems science, proposing that the cosmos is an intrinsically living, self-organizing **dynamic manifold**. Its core theory, “Activationism,” reinterprets concepts like “symmetry breaking,” positing that the manifestation of all phenomena is a necessary event wherein cosmic potential is “activated” from a latent state.
 
+- 在 ITP‑CLDS 中，“宇宙生命”并不是把宇宙比喻为生命体。宇宙生命动态系统给出的是一套生成法则，生命体只是这套法则之中的一分子。框架里用的不是比喻，而是取物比类。
+
+- "Cosmic Life" within ITP‑CLDS is not a metaphor that likens the universe to a living creature. The Cosmic Life Dynamic System provides a set of generative principles, and living beings are only one manifestation under these principles.Use in this framework is not figurative comparison, but the method of analogical categorization (quwu bilei)— drawing inferences by patterned analogy.
+
 ## 核心概念与框架 / Core Concepts and Framework
 ### 气-形差分 / Qi-Form Differentiation
 -   **中文**：宇宙的基本过程是“**气**”（无形能量、潜能、信息）与“**形**”（有形结构、显化现象）之间永不停息的相互转化与循环。
